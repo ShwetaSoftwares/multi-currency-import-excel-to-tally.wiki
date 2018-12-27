@@ -21,5 +21,5 @@ Ensure that you enable the Multi-currency feature in Tally and create the requir
 1. To import vouchers with Forex, specify the Currency, Forex Amount, ROE
 2. To import vouchers in Base currency, keep the "Currency, Forex Amount and ROE" columns blank.
 
-Please note that this repository includes only the excel templates. You must download the udiMagic software separately from [https://www.rtslink.com/downloads/](https://www.rtslink.com/downloads/) to import data from these templates into Tally ERP 9. The DEMO version of udiMagic is free to try for limited period.
+Please note that this repository includes only the excel templates. You must download the udiMagic software separately from [https://www.rtslink.com/](https://www.rtslink.com/) to import data from these templates into Tally ERP 9. The DEMO version of udiMagic is free to try for limited period.
 
